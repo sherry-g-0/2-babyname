@@ -1,0 +1,25 @@
+===========================================
+  BABY NAME FINDER - QUICK START GUIDE
+===========================================
+
+The server is now running! 
+
+✅ Open your web browser and go to:
+   http://localhost:8000
+
+If you see "This site can't be reached":
+1. Make sure the server is running (check terminal)
+2. Try: http://127.0.0.1:8000
+3. Make sure no firewall is blocking port 8000
+
+To start the server manually:
+1. Open Terminal
+2. Navigate to: cd baby-name-finder
+3. Run: python3 server.py
+4. Keep the terminal window open while using the website
+
+To stop the server:
+- Press Ctrl+C in the terminal where it's running
+
+Need help? Check README.md for more details.
+

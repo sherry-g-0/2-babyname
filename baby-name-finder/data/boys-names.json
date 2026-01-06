@@ -1,0 +1,7858 @@
+[
+  {
+    "name": "Liam",
+    "popularity_rank": 1,
+    "meaning": "Strong-willed warrior, protector",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Liam Neeson",
+      "Liam Hemsworth",
+      "Liam Payne",
+      "Liam Gallagher",
+      "Liam McIntyre"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Noah",
+    "popularity_rank": 2,
+    "meaning": "Rest, comfort, peace",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Noah Centineo",
+      "Noah Schnapp",
+      "Noah Cyrus",
+      "Noah Wyle",
+      "Noah Taylor"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Oliver",
+    "popularity_rank": 3,
+    "meaning": "Olive tree, symbol of peace",
+    "origin": "Latin",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Oliver Stone",
+      "Oliver Platt",
+      "Oliver Reed",
+      "Oliver Hudson",
+      "Oliver Phelps"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "James",
+    "popularity_rank": 4,
+    "meaning": "Supplanter, one who follows",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "James Franco",
+      "James McAvoy",
+      "James Bond",
+      "James Dean",
+      "James Corden"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Elijah",
+    "popularity_rank": 5,
+    "meaning": "My God is Yahweh, the Lord is my God",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Elijah Wood",
+      "Elijah Blue Allman",
+      "Elijah Kelley",
+      "Elijah Burke",
+      "Elijah Price"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "William",
+    "popularity_rank": 6,
+    "meaning": "Resolute protector, strong-willed guardian",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "William Shakespeare",
+      "William Shatner",
+      "William H. Macy",
+      "William Hurt",
+      "William Baldwin"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Henry",
+    "popularity_rank": 7,
+    "meaning": "Ruler of the household, estate ruler",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Henry Cavill",
+      "Henry Fonda",
+      "Henry Winkler",
+      "Henry Rollins",
+      "Henry Golding"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Jack",
+    "popularity_rank": 8,
+    "meaning": "God is gracious, Yahweh is gracious",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Jack Nicholson",
+      "Jack Black",
+      "Jack White",
+      "Jack Lemmon",
+      "Jack Palance"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lucas",
+    "popularity_rank": 9,
+    "meaning": "Light, bringer of light",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Lucas Till",
+      "Lucas Grabeel",
+      "Lucas Hedges",
+      "Lucas Black",
+      "Lucas Neff"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Benjamin",
+    "popularity_rank": 10,
+    "meaning": "Son of the right hand, son of the south",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Benjamin Bratt",
+      "Benjamin Walker",
+      "Benjamin McKenzie",
+      "Benjamin Millepied",
+      "Benjamin Stockham"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Theodore",
+    "popularity_rank": 11,
+    "meaning": "Gift of God, divine gift",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Theodore Roosevelt",
+      "Theodore Bikel",
+      "Theodore Shapiro",
+      "Theodore Sturgeon",
+      "Theodore Dreiser"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Mason",
+    "popularity_rank": 12,
+    "meaning": "Stone worker, builder",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Mason Mount",
+      "Mason Crosby",
+      "Mason Plumlee",
+      "Mason Gamble",
+      "Mason Cook"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Ethan",
+    "popularity_rank": 13,
+    "meaning": "Strong, firm, enduring",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Ethan Hawke",
+      "Ethan Embry",
+      "Ethan Suplee",
+      "Ethan Phillips",
+      "Ethan Peck"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Alexander",
+    "popularity_rank": 14,
+    "meaning": "Defender of men, protector of mankind",
+    "origin": "Greek",
+    "syllables": 4,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Alexander Skarsgård",
+      "Alexander Ludwig",
+      "Alexander Payne",
+      "Alexander Siddig",
+      "Alexander Armstrong"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Michael",
+    "popularity_rank": 15,
+    "meaning": "Who is like God",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Michael Jordan",
+      "Michael Jackson",
+      "Michael B. Jordan",
+      "Michael Fassbender",
+      "Michael Caine"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Daniel",
+    "popularity_rank": 16,
+    "meaning": "God is my judge",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Daniel Radcliffe",
+      "Daniel Craig",
+      "Daniel Day-Lewis",
+      "Daniel Brühl",
+      "Daniel Kaluuya"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Matthew",
+    "popularity_rank": 17,
+    "meaning": "Gift of God",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Matthew McConaughey",
+      "Matthew Broderick",
+      "Matthew Perry",
+      "Matthew Modine",
+      "Matthew Lillard"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Aiden",
+    "popularity_rank": 18,
+    "meaning": "Little fire, fiery one",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Aiden Turner",
+      "Aiden Gillen",
+      "Aiden Quinn",
+      "Aiden English",
+      "Aiden Pearce"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Joseph",
+    "popularity_rank": 19,
+    "meaning": "God will increase, he will add",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Joseph Gordon-Levitt",
+      "Joseph Fiennes",
+      "Joseph Morgan",
+      "Joseph Mazzello",
+      "Joseph Sikora"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Logan",
+    "popularity_rank": 20,
+    "meaning": "Small hollow, little hollow",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Logan Lerman",
+      "Logan Marshall-Green",
+      "Logan Miller",
+      "Logan Browning",
+      "Logan Henderson"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "David",
+    "popularity_rank": 21,
+    "meaning": "Beloved, friend",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "David Bowie",
+      "David Beckham",
+      "David Tennant",
+      "David Duchovny",
+      "David Schwimmer"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Jackson",
+    "popularity_rank": 22,
+    "meaning": "Son of Jack",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Jackson Pollock",
+      "Jackson Rathbone",
+      "Jackson Wang",
+      "Jackson Yee",
+      "Jackson Avery"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Levi",
+    "popularity_rank": 23,
+    "meaning": "Joined, attached, united",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Levi Miller",
+      "Levi Kreis",
+      "Levi Dylan",
+      "Levi Stubbs",
+      "Levi Johnston"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Sebastian",
+    "popularity_rank": 24,
+    "meaning": "Venerable, revered",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Sebastian Stan",
+      "Sebastian Cabot",
+      "Sebastian Bach",
+      "Sebastian Roché",
+      "Sebastian Maniscalco"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Mateo",
+    "popularity_rank": 25,
+    "meaning": "Gift of God",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Mateo Arias",
+      "Mateo Messina",
+      "Mateo Gil",
+      "Mateo Carvajal",
+      "Mateo Falcone"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Carter",
+    "popularity_rank": 26,
+    "meaning": "Cart driver, transporter",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Carter Jenkins",
+      "Carter Oosterhouse",
+      "Carter Bays",
+      "Carter Burwell",
+      "Carter Beauford"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Owen",
+    "popularity_rank": 27,
+    "meaning": "Young warrior, noble",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Owen Wilson",
+      "Owen Teague",
+      "Owen Benjamin",
+      "Owen Gleiberman",
+      "Owen Marshall"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Wyatt",
+    "popularity_rank": 28,
+    "meaning": "Brave in war, warrior",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Wyatt Russell",
+      "Wyatt Oleff",
+      "Wyatt Nash",
+      "Wyatt Cenac",
+      "Wyatt Earp"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Grayson",
+    "popularity_rank": 29,
+    "meaning": "Son of the gray-haired one",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Grayson Boucher",
+      "Grayson McCouch",
+      "Grayson Holt",
+      "Grayson Russell",
+      "Grayson Chance"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Lincoln",
+    "popularity_rank": 30,
+    "meaning": "Town by the pool, settlement by the water",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Abraham Lincoln",
+      "Lincoln Peirce",
+      "Lincoln Chafee",
+      "Lincoln Thompson",
+      "Lincoln Lewis"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "John",
+    "popularity_rank": 31,
+    "meaning": "God is gracious",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "John Lennon",
+      "John Travolta",
+      "John Cena",
+      "John Krasinski",
+      "John Malkovich"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Luke",
+    "popularity_rank": 32,
+    "meaning": "Light-giving, bringer of light",
+    "origin": "Greek",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Luke Skywalker",
+      "Luke Wilson",
+      "Luke Hemsworth",
+      "Luke Perry",
+      "Luke Grimes"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Julian",
+    "popularity_rank": 33,
+    "meaning": "Youthful, downy-bearded",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Julian McMahon",
+      "Julian Sands",
+      "Julian Morris",
+      "Julian Barratt",
+      "Julian Casablancas"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Ryan",
+    "popularity_rank": 34,
+    "meaning": "Little king",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Ryan Reynolds",
+      "Ryan Gosling",
+      "Ryan Phillippe",
+      "Ryan Seacrest",
+      "Ryan Murphy"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Jaxon",
+    "popularity_rank": 35,
+    "meaning": "Son of Jack",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Jaxon Bieber",
+      "Jaxon Smith-Njigba",
+      "Jaxon Williams",
+      "Jaxon Shipley",
+      "Jaxon Hayes"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Nathan",
+    "popularity_rank": 36,
+    "meaning": "He gave, gift",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Nathan Fillion",
+      "Nathan Lane",
+      "Nathan Kress",
+      "Nathan Phillips",
+      "Nathan Parsons"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Isaiah",
+    "popularity_rank": 37,
+    "meaning": "Salvation of the Lord",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Isaiah Mustafa",
+      "Isaiah Washington",
+      "Isaiah Rashad",
+      "Isaiah Thomas",
+      "Isaiah Bradley"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Thomas",
+    "popularity_rank": 38,
+    "meaning": "Twin",
+    "origin": "Aramaic",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Thomas Edison",
+      "Thomas Jefferson",
+      "Thomas Hanks",
+      "Thomas Brodie-Sangster",
+      "Thomas Jane"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Charles",
+    "popularity_rank": 39,
+    "meaning": "Free man, man",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Charles Chaplin",
+      "Charles Bronson",
+      "Charles Dance",
+      "Charles Barkley",
+      "Charles Manson"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Christopher",
+    "popularity_rank": 40,
+    "meaning": "Bearer of Christ",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Christopher Walken",
+      "Christopher Plummer",
+      "Christopher Reeve",
+      "Christopher Nolan",
+      "Christopher Mintz-Plasse"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Maverick",
+    "popularity_rank": 41,
+    "meaning": "Independent, nonconformist",
+    "origin": "American",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Maverick Carter",
+      "Maverick McNeilly",
+      "Maverick Sabre",
+      "Maverick Vinales",
+      "Maverick Viñales"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Josiah",
+    "popularity_rank": 42,
+    "meaning": "Fire of the Lord, the Lord supports",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Josiah Duggar",
+      "Josiah Warren",
+      "Josiah Bartlett",
+      "Josiah Henson",
+      "Josiah Strong"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Elias",
+    "popularity_rank": 43,
+    "meaning": "Yahweh is God, the Lord is my God",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Elias Koteas",
+      "Elias Toufexis",
+      "Elias Pettersson",
+      "Elias Harris",
+      "Elias Bender Rønnenfelt"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Wayne",
+    "popularity_rank": 44,
+    "meaning": "Wagon maker, cartwright",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Wayne Gretzky",
+      "Wayne Rooney",
+      "Wayne Brady",
+      "Wayne Knight",
+      "Wayne Newton"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Aaron",
+    "popularity_rank": 45,
+    "meaning": "High mountain, exalted",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Aaron Paul",
+      "Aaron Taylor-Johnson",
+      "Aaron Eckhart",
+      "Aaron Rodgers",
+      "Aaron Sorkin"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Connor",
+    "popularity_rank": 46,
+    "meaning": "Lover of hounds, wolf lover",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Connor Jessup",
+      "Connor Paolo",
+      "Connor Cruise",
+      "Connor Franta",
+      "Connor Price"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Hunter",
+    "popularity_rank": 47,
+    "meaning": "One who hunts",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Hunter Hayes",
+      "Hunter Parrish",
+      "Hunter Doohan",
+      "Hunter Schafer",
+      "Hunter Biden"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Adrian",
+    "popularity_rank": 48,
+    "meaning": "From Hadria, dark one",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Adrian Grenier",
+      "Adrian Brody",
+      "Adrian Peterson",
+      "Adrian Pasdar",
+      "Adrian Lester"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Cameron",
+    "popularity_rank": 49,
+    "meaning": "Crooked nose",
+    "origin": "Scottish",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Cameron Diaz",
+      "Cameron Monaghan",
+      "Cameron Boyce",
+      "Cameron Mathison",
+      "Cameron Douglas"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Leo",
+    "popularity_rank": 50,
+    "meaning": "Lion",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Leonardo DiCaprio",
+      "Leo Messi",
+      "Leo Tolstoy",
+      "Leo Sayer",
+      "Leo Varadkar"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Ian",
+    "popularity_rank": 51,
+    "meaning": "God is gracious",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Ian McKellen",
+      "Ian Somerhalder",
+      "Ian Ziering",
+      "Ian McShane",
+      "Ian Holm"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Christian",
+    "popularity_rank": 52,
+    "meaning": "Follower of Christ",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Christian Bale",
+      "Christian Slater",
+      "Christian Serratos",
+      "Christian Kane",
+      "Christian Keyes"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Landon",
+    "popularity_rank": 53,
+    "meaning": "Long hill, ridge",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Landon Donovan",
+      "Landon Liboiron",
+      "Landon Barker",
+      "Landon Tewers",
+      "Landon Cider"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Colton",
+    "popularity_rank": 54,
+    "meaning": "Coal town, dark settlement",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Colton Haynes",
+      "Colton Underwood",
+      "Colton Dixon",
+      "Colton Orr",
+      "Colton Herta"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Roman",
+    "popularity_rank": 55,
+    "meaning": "From Rome, citizen of Rome",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Roman Reigns",
+      "Roman Polanski",
+      "Roman Atwood",
+      "Roman Kemp",
+      "Roman Griffin Davis"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Axel",
+    "popularity_rank": 56,
+    "meaning": "Father of peace",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Axel Rose",
+      "Axel Witsel",
+      "Axel Tuanzebe",
+      "Axel Disasi",
+      "Axel Rudi Pell"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Cooper",
+    "popularity_rank": 57,
+    "meaning": "Barrel maker",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Cooper Hoffman",
+      "Cooper Barnes",
+      "Cooper Andrews",
+      "Cooper Kupp",
+      "Cooper Manning"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Brayden",
+    "popularity_rank": 58,
+    "meaning": "Broad valley, wide meadow",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Brayden Point",
+      "Brayden Schenn",
+      "Brayden McNabb",
+      "Brayden Holtby",
+      "Brayden Yager"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Easton",
+    "popularity_rank": 59,
+    "meaning": "East town, eastern settlement",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Easton Corbin",
+      "Easton Stick",
+      "Easton Tobin",
+      "Easton Wood",
+      "Easton Main"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kevin",
+    "popularity_rank": 60,
+    "meaning": "Handsome birth, beautiful",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Kevin Hart",
+      "Kevin Spacey",
+      "Kevin Bacon",
+      "Kevin Costner",
+      "Kevin Durant"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Jose",
+    "popularity_rank": 61,
+    "meaning": "God will increase",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "José Mourinho",
+      "José Altuve",
+      "José Bautista",
+      "José Canseco",
+      "José Feliciano"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Tyler",
+    "popularity_rank": 62,
+    "meaning": "Tile maker, roofer",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Tyler Perry",
+      "Tyler Posey",
+      "Tyler Hoechlin",
+      "Tyler Lockwood",
+      "Tyler Joseph"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Brandon",
+    "popularity_rank": 63,
+    "meaning": "Broom-covered hill",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Brandon Routh",
+      "Brandon Lee",
+      "Brandon Flowers",
+      "Brandon Boyd",
+      "Brandon Sanderson"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Asher",
+    "popularity_rank": 64,
+    "meaning": "Happy, blessed",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Asher Roth",
+      "Asher Angel",
+      "Asher Monroe",
+      "Asher Book",
+      "Asher Keddie"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Jaxson",
+    "popularity_rank": 65,
+    "meaning": "Son of Jack",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Jaxson Hayes",
+      "Jaxson Ryker",
+      "Jaxson Smith-Njigba",
+      "Jaxson Williams",
+      "Jaxson Shipley"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Jason",
+    "popularity_rank": 66,
+    "meaning": "Healer, to heal",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Jason Momoa",
+      "Jason Statham",
+      "Jason Bateman",
+      "Jason Segel",
+      "Jason Derulo"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Ayden",
+    "popularity_rank": 67,
+    "meaning": "Little fire",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Ayden Mayeri",
+      "Ayden Callaghan",
+      "Ayden Hossler",
+      "Ayden Bristow",
+      "Ayden Williams"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Zachary",
+    "popularity_rank": 68,
+    "meaning": "The Lord has remembered",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Zachary Quinto",
+      "Zachary Levi",
+      "Zachary Gordon",
+      "Zachary Taylor",
+      "Zachary Knighton"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Caleb",
+    "popularity_rank": 69,
+    "meaning": "Dog, faithful",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Caleb Landry Jones",
+      "Caleb McLaughlin",
+      "Caleb Followill",
+      "Caleb Carr",
+      "Caleb Johnson"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Xavier",
+    "popularity_rank": 70,
+    "meaning": "New house, bright",
+    "origin": "Basque",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Xavier Dolan",
+      "Xavier Samuel",
+      "Xavier Woods",
+      "Xavier Tillman",
+      "Xavier Rhodes"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Ryder",
+    "popularity_rank": 71,
+    "meaning": "Horseman, knight",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Ryder Strong",
+      "Ryder Allen",
+      "Ryder McLaughlin",
+      "Ryder Robinson",
+      "Ryder Lynn"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Adam",
+    "popularity_rank": 72,
+    "meaning": "Man, earth",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Adam Sandler",
+      "Adam Driver",
+      "Adam Levine",
+      "Adam Scott",
+      "Adam Brody"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Robert",
+    "popularity_rank": 73,
+    "meaning": "Bright fame, shining glory",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Robert Downey Jr.",
+      "Robert De Niro",
+      "Robert Pattinson",
+      "Robert Redford",
+      "Robert Plant"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Jonathan",
+    "popularity_rank": 74,
+    "meaning": "God has given",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Jonathan Taylor Thomas",
+      "Jonathan Groff",
+      "Jonathan Rhys Meyers",
+      "Jonathan Frakes",
+      "Jonathan Banks"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Nolan",
+    "popularity_rank": 75,
+    "meaning": "Champion, descendant of the famous one",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Nolan North",
+      "Nolan Gould",
+      "Nolan Ryan",
+      "Nolan Arenado",
+      "Nolan Funk"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Nicholas",
+    "popularity_rank": 76,
+    "meaning": "Victory of the people",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Nicholas Cage",
+      "Nicholas Hoult",
+      "Nicholas Braun",
+      "Nicholas D'Agosto",
+      "Nicholas Sparks"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Evan",
+    "popularity_rank": 77,
+    "meaning": "God is gracious",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Evan Peters",
+      "Evan Rachel Wood",
+      "Evan Spiegel",
+      "Evan Longoria",
+      "Evan Turner"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Luca",
+    "popularity_rank": 78,
+    "meaning": "Light",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Luca Guadagnino",
+      "Luca Marinelli",
+      "Luca Zidane",
+      "Luca Modric",
+      "Luca Toni"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Miles",
+    "popularity_rank": 79,
+    "meaning": "Soldier, merciful",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Miles Teller",
+      "Miles Davis",
+      "Miles Morales",
+      "Miles Heizer",
+      "Miles Brown"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Parker",
+    "popularity_rank": 80,
+    "meaning": "Park keeper",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Parker Posey",
+      "Parker Young",
+      "Parker Schnabel",
+      "Parker Bohn III",
+      "Parker Stevenson"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Austin",
+    "popularity_rank": 81,
+    "meaning": "Great, magnificent",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Austin Butler",
+      "Austin Mahone",
+      "Austin Nichols",
+      "Austin Stowell",
+      "Austin Amelio"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Colin",
+    "popularity_rank": 82,
+    "meaning": "Young pup, cub",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Colin Firth",
+      "Colin Farrell",
+      "Colin Hanks",
+      "Colin Jost",
+      "Colin O'Donoghue"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Jordan",
+    "popularity_rank": 83,
+    "meaning": "To flow down",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Michael Jordan",
+      "Jordan Peele",
+      "Jordan Fisher",
+      "Jordan Spieth",
+      "Jordan Belfort"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Chase",
+    "popularity_rank": 84,
+    "meaning": "Hunter",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Chase Crawford",
+      "Chase Rice",
+      "Chase Utley",
+      "Chase Young",
+      "Chase Elliott"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Dominic",
+    "popularity_rank": 85,
+    "meaning": "Of the Lord, belonging to God",
+    "origin": "Latin",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Dominic West",
+      "Dominic Cooper",
+      "Dominic Monaghan",
+      "Dominic Purcell",
+      "Dominic Sherwood"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Tristan",
+    "popularity_rank": 86,
+    "meaning": "Tumult, outcry",
+    "origin": "Celtic",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Tristan Wilds",
+      "Tristan Thompson",
+      "Tristan Evans",
+      "Tristan MacManus",
+      "Tristan Gemmill"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Blake",
+    "popularity_rank": 87,
+    "meaning": "Dark, black",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Blake Lively",
+      "Blake Shelton",
+      "Blake Griffin",
+      "Blake Anderson",
+      "Blake Harrison"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Jace",
+    "popularity_rank": 88,
+    "meaning": "Healer",
+    "origin": "Greek",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Jace Norman",
+      "Jace Peterson",
+      "Jace Amaro",
+      "Jace Billingsley",
+      "Jace Sternberger"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Max",
+    "popularity_rank": 89,
+    "meaning": "Greatest",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Max Greenfield",
+      "Max Martini",
+      "Max Irons",
+      "Max Minghella",
+      "Max Thieriot"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Declan",
+    "popularity_rank": 90,
+    "meaning": "Full of goodness",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Declan McKenna",
+      "Declan Donnelly",
+      "Declan Galbraith",
+      "Declan Rice",
+      "Declan Bennett"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Brody",
+    "popularity_rank": 91,
+    "meaning": "Ditch, muddy place",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Brody Jenner",
+      "Brody Dalle",
+      "Brody Stevens",
+      "Brody Condon",
+      "Brody Malone"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Finn",
+    "popularity_rank": 92,
+    "meaning": "Fair, white",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Finn Wolfhard",
+      "Finn Jones",
+      "Finn Cole",
+      "Finn Balor",
+      "Finn Wittrock"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Bentley",
+    "popularity_rank": 93,
+    "meaning": "Bent grass meadow",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Bentley Green",
+      "Bentley Kalu",
+      "Bentley Mitchum",
+      "Bentley Hewitt",
+      "Bentley Williams"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Damian",
+    "popularity_rank": 94,
+    "meaning": "To tame, subdue",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Damian Lewis",
+      "Damian Lillard",
+      "Damian Marley",
+      "Damian McGinty",
+      "Damian Hurley"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Ezekiel",
+    "popularity_rank": 95,
+    "meaning": "God strengthens",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Ezekiel Elliott",
+      "Ezekiel Ansah",
+      "Ezekiel Kemboi",
+      "Ezekiel Jackson",
+      "Ezekiel Pacheco"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Silas",
+    "popularity_rank": 96,
+    "meaning": "Forest, woods",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Silas Weir Mitchell",
+      "Silas Carson",
+      "Silas Howard",
+      "Silas Redd",
+      "Silas Nacita"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Antonio",
+    "popularity_rank": 97,
+    "meaning": "Priceless, invaluable",
+    "origin": "Spanish",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Antonio Banderas",
+      "Antonio Brown",
+      "Antonio Gates",
+      "Antonio Cromartie",
+      "Antonio Esfandiari"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Miguel",
+    "popularity_rank": 98,
+    "meaning": "Who is like God",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Miguel",
+      "Miguel Ángel Silvestre",
+      "Miguel Cotto",
+      "Miguel Cabrera",
+      "Miguel Herrera"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Jayden",
+    "popularity_rank": 99,
+    "meaning": "God has heard",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Jayden Smith",
+      "Jayden James",
+      "Jayden Bartels",
+      "Jayden Federline",
+      "Jayden Bieber"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Giovanni",
+    "popularity_rank": 100,
+    "meaning": "God is gracious",
+    "origin": "Italian",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Giovanni Ribisi",
+      "Giovanni van Bronckhorst",
+      "Giovanni Trapattoni",
+      "Giovanni Dos Santos",
+      "Giovanni Reyna"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Luis",
+    "popularity_rank": 101,
+    "meaning": "Famous warrior",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Luis Fonsi",
+      "Luis Suárez",
+      "Luis Figo",
+      "Luis Miguel",
+      "Luis Guzmán"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Diego",
+    "popularity_rank": 102,
+    "meaning": "Supplanter",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Diego Luna",
+      "Diego Maradona",
+      "Diego Costa",
+      "Diego Forlán",
+      "Diego Velázquez"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Bryce",
+    "popularity_rank": 103,
+    "meaning": "Speckled, freckled",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Bryce Dallas Howard",
+      "Bryce Harper",
+      "Bryce Papenbrook",
+      "Bryce Johnson",
+      "Bryce Mitchell"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Theo",
+    "popularity_rank": 104,
+    "meaning": "Gift of God",
+    "origin": "Greek",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Theo James",
+      "Theo Rossi",
+      "Theo Von",
+      "Theo Walcott",
+      "Theo Pinson"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Harrison",
+    "popularity_rank": 105,
+    "meaning": "Son of Harry",
+    "origin": "English",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Harrison Ford",
+      "Harrison Barnes",
+      "Harrison Gilbertson",
+      "Harrison Osterfield",
+      "Harrison Bader"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Beau",
+    "popularity_rank": 106,
+    "meaning": "Handsome, beautiful",
+    "origin": "French",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Beau Bridges",
+      "Beau Mirchoff",
+      "Beau Willimon",
+      "Beau Garrett",
+      "Beau Knapp"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Alex",
+    "popularity_rank": 107,
+    "meaning": "Defender of men",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Alex Turner",
+      "Alex Pettyfer",
+      "Alex Wolff",
+      "Alex Lawther",
+      "Alex Sharp"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Jasper",
+    "popularity_rank": 108,
+    "meaning": "Treasurer",
+    "origin": "Persian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Jasper Johns",
+      "Jasper Carrott",
+      "Jasper Pääkkönen",
+      "Jasper Cillessen",
+      "Jasper Dolphin"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Kai",
+    "popularity_rank": 109,
+    "meaning": "Sea, ocean",
+    "origin": "Hawaiian",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Kai Greene",
+      "Kai Havertz",
+      "Kai Lenny",
+      "Kai Winding",
+      "Kai Ryssdal"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Gavin",
+    "popularity_rank": 110,
+    "meaning": "White hawk",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Gavin Rossdale",
+      "Gavin DeGraw",
+      "Gavin Newsom",
+      "Gavin MacLeod",
+      "Gavin Free"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Bennett",
+    "popularity_rank": 111,
+    "meaning": "Blessed",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Bennett Miller",
+      "Bennett Cerf",
+      "Bennett Jackson",
+      "Bennett Salvatore",
+      "Bennett Omalu"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Everett",
+    "popularity_rank": 112,
+    "meaning": "Brave boar",
+    "origin": "English",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Everett McGill",
+      "Everett Sloane",
+      "Everett Dirksen",
+      "Everett Ruess",
+      "Everett True"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Micah",
+    "popularity_rank": 113,
+    "meaning": "Who is like God",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Micah Richards",
+      "Micah Sloat",
+      "Micah Kiser",
+      "Micah Hyde",
+      "Micah Parsons"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Vincent",
+    "popularity_rank": 114,
+    "meaning": "Conquering, victorious",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Vincent van Gogh",
+      "Vincent Price",
+      "Vincent D'Onofrio",
+      "Vincent Cassel",
+      "Vincent Kartheiser"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Justin",
+    "popularity_rank": 115,
+    "meaning": "Just, fair",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Justin Timberlake",
+      "Justin Bieber",
+      "Justin Theroux",
+      "Justin Long",
+      "Justin Hartley"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Patrick",
+    "popularity_rank": 116,
+    "meaning": "Nobleman, patrician",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Patrick Stewart",
+      "Patrick Dempsey",
+      "Patrick Swayze",
+      "Patrick Wilson",
+      "Patrick Stump"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Richard",
+    "popularity_rank": 117,
+    "meaning": "Brave ruler",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Richard Gere",
+      "Richard Burton",
+      "Richard Harris",
+      "Richard Dreyfuss",
+      "Richard Madden"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Timothy",
+    "popularity_rank": 118,
+    "meaning": "Honoring God",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Timothy Olyphant",
+      "Timothy Dalton",
+      "Timothy Spall",
+      "Timothy Hutton",
+      "Timothy Busfield"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Steven",
+    "popularity_rank": 119,
+    "meaning": "Crown, garland",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Steven Spielberg",
+      "Steven Seagal",
+      "Steven Tyler",
+      "Steven Yeun",
+      "Steven Strait"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kenneth",
+    "popularity_rank": 120,
+    "meaning": "Handsome, born of fire",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Kenneth Branagh",
+      "Kenneth Williams",
+      "Kenneth Choi",
+      "Kenneth Faried",
+      "Kenneth Cole"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Jesse",
+    "popularity_rank": 121,
+    "meaning": "Gift, wealth",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Jesse Eisenberg",
+      "Jesse Williams",
+      "Jesse McCartney",
+      "Jesse Plemons",
+      "Jesse Ventura"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Marcus",
+    "popularity_rank": 122,
+    "meaning": "Dedicated to Mars",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Marcus Rashford",
+      "Marcus Smart",
+      "Marcus Mumford",
+      "Marcus Mariota",
+      "Marcus Camby"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Brian",
+    "popularity_rank": 123,
+    "meaning": "High, noble",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Brian Cox",
+      "Brian Cranston",
+      "Brian May",
+      "Brian Wilson",
+      "Brian Dennehy"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Edward",
+    "popularity_rank": 124,
+    "meaning": "Wealthy guardian",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Edward Norton",
+      "Edward James Olmos",
+      "Edward Burns",
+      "Edward Furlong",
+      "Edward Snowden"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Ronald",
+    "popularity_rank": 125,
+    "meaning": "Ruler's counselor",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Ronald Reagan",
+      "Ronald McDonald",
+      "Ronald Koeman",
+      "Ronald Acuña Jr.",
+      "Ronald Araújo"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Anthony",
+    "popularity_rank": 126,
+    "meaning": "Priceless one",
+    "origin": "Latin",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Anthony Hopkins",
+      "Anthony Mackie",
+      "Anthony Anderson",
+      "Anthony Edwards",
+      "Anthony Kiedis"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Eric",
+    "popularity_rank": 127,
+    "meaning": "Eternal ruler",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Eric Clapton",
+      "Eric Bana",
+      "Eric Stoltz",
+      "Eric Roberts",
+      "Eric Dane"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Stephen",
+    "popularity_rank": 128,
+    "meaning": "Crown",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Stephen King",
+      "Stephen Curry",
+      "Stephen Colbert",
+      "Stephen Amell",
+      "Stephen Merchant"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Andrew",
+    "popularity_rank": 129,
+    "meaning": "Man, warrior",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Andrew Garfield",
+      "Andrew Lincoln",
+      "Andrew Scott",
+      "Andrew Rannells",
+      "Andrew Dice Clay"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Joshua",
+    "popularity_rank": 130,
+    "meaning": "The Lord is salvation",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Joshua Jackson",
+      "Joshua Radin",
+      "Joshua Bell",
+      "Joshua Malina",
+      "Joshua Leonard"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Mark",
+    "popularity_rank": 131,
+    "meaning": "Dedicated to Mars",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Mark Wahlberg",
+      "Mark Ruffalo",
+      "Mark Strong",
+      "Mark Hamill",
+      "Mark Ronson"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Jeremy",
+    "popularity_rank": 132,
+    "meaning": "The Lord exalts",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Jeremy Renner",
+      "Jeremy Irons",
+      "Jeremy Piven",
+      "Jeremy Strong",
+      "Jeremy Allen White"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Raymond",
+    "popularity_rank": 133,
+    "meaning": "Wise protector",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Raymond Reddington",
+      "Raymond Burr",
+      "Raymond Carver",
+      "Raymond Chandler",
+      "Raymond Felton"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Gregory",
+    "popularity_rank": 134,
+    "meaning": "Watchful, alert",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Gregory Peck",
+      "Gregory House",
+      "Gregory Itzin",
+      "Gregory Porter",
+      "Gregory Helms"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Samuel",
+    "popularity_rank": 135,
+    "meaning": "God has heard",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Samuel L. Jackson",
+      "Samuel Beckett",
+      "Samuel Morse",
+      "Samuel West",
+      "Samuel Roukin"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Frank",
+    "popularity_rank": 136,
+    "meaning": "Free man",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Frank Sinatra",
+      "Frank Ocean",
+      "Frank Miller",
+      "Frank Langella",
+      "Frank Grillo"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lawrence",
+    "popularity_rank": 137,
+    "meaning": "From Laurentum",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Lawrence Fishburne",
+      "Lawrence Taylor",
+      "Lawrence O'Donnell",
+      "Lawrence Kasdan",
+      "Lawrence Bender"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Sean",
+    "popularity_rank": 138,
+    "meaning": "God is gracious",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Sean Connery",
+      "Sean Penn",
+      "Sean Bean",
+      "Sean Astin",
+      "Sean Hayes"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Scott",
+    "popularity_rank": 139,
+    "meaning": "From Scotland",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Scott Bakula",
+      "Scott Caan",
+      "Scott Eastwood",
+      "Scott Speedman",
+      "Scott Adkins"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Peter",
+    "popularity_rank": 140,
+    "meaning": "Rock, stone",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Peter Dinklage",
+      "Peter Jackson",
+      "Peter Sellers",
+      "Peter O'Toole",
+      "Peter Stormare"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Bobby",
+    "popularity_rank": 141,
+    "meaning": "Protector",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Bobby"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Ralph",
+    "popularity_rank": 142,
+    "meaning": "Kind",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Ralph Fiennes",
+      "Ralph Lauren",
+      "Ralph Macchio",
+      "Ralph Richardson",
+      "Ralph Bellamy"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Randy",
+    "popularity_rank": 143,
+    "meaning": "Bright",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Randy"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Gary",
+    "popularity_rank": 144,
+    "meaning": "Bright",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Gary Oldman",
+      "Gary Sinise",
+      "Gary Cooper",
+      "Gary Busey",
+      "Gary Lineker"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Larry",
+    "popularity_rank": 145,
+    "meaning": "Protector",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Larry"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Jeffrey",
+    "popularity_rank": 146,
+    "meaning": "Determined",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Jeffrey Dean Morgan",
+      "Jeffrey Wright",
+      "Jeffrey Tambor",
+      "Jeffrey Combs",
+      "Jeffrey Donovan"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Paul",
+    "popularity_rank": 147,
+    "meaning": "Small, humble",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Paul Newman",
+      "Paul Rudd",
+      "Paul McCartney",
+      "Paul Giamatti",
+      "Paul Walker"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Carl",
+    "popularity_rank": 148,
+    "meaning": "Free man",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Carl Weathers",
+      "Carl Reiner",
+      "Carl Sagan",
+      "Carl Lewis",
+      "Carl Edwards"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Arthur",
+    "popularity_rank": 149,
+    "meaning": "Bear, noble",
+    "origin": "Celtic",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Arthur Miller",
+      "Arthur Conan Doyle",
+      "Arthur Ashe",
+      "Arthur Darvill",
+      "Arthur Chu"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Victor",
+    "popularity_rank": 150,
+    "meaning": "Conqueror, winner",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Victor Garber",
+      "Victor Hugo",
+      "Victor Cruz",
+      "Victor Ortiz",
+      "Victor Oladipo"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Albert",
+    "popularity_rank": 151,
+    "meaning": "Noble, bright",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Albert Einstein",
+      "Albert Finney",
+      "Albert Brooks",
+      "Albert Pujols",
+      "Albert Hammond Jr."
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Joe",
+    "popularity_rank": 152,
+    "meaning": "God will increase",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Joe Biden",
+      "Joe Rogan",
+      "Joe Pesci",
+      "Joe Mantegna",
+      "Joe Manganiello"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Juan",
+    "popularity_rank": 153,
+    "meaning": "God is gracious",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Juan Carlos",
+      "Juan Mata",
+      "Juan Pablo Montoya",
+      "Juan Martín del Potro",
+      "Juan Gabriel"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Willie",
+    "popularity_rank": 154,
+    "meaning": "Divine",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Willie Nelson",
+      "Willie Mays",
+      "Willie Brown",
+      "Willie Geist",
+      "Willie Aames"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Russell",
+    "popularity_rank": 155,
+    "meaning": "Pure",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Russell Crowe",
+      "Russell Brand",
+      "Russell Wilson",
+      "Russell Simmons",
+      "Russell Tovey"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Louis",
+    "popularity_rank": 156,
+    "meaning": "Bright",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Louis"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Philip",
+    "popularity_rank": 157,
+    "meaning": "Powerful",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Philip"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Johnny",
+    "popularity_rank": 158,
+    "meaning": "Honest",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Johnny"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Roy",
+    "popularity_rank": 159,
+    "meaning": "Determined",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Roy"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Eugene",
+    "popularity_rank": 160,
+    "meaning": "Beautiful",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Eugene"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Howard",
+    "popularity_rank": 161,
+    "meaning": "Wise",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Howard"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Alan",
+    "popularity_rank": 162,
+    "meaning": "Brave warrior",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Alan"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Kaden",
+    "popularity_rank": 163,
+    "meaning": "Harmonious",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Kaden"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kaleb",
+    "popularity_rank": 164,
+    "meaning": "Noble",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Kaleb"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kameron",
+    "popularity_rank": 165,
+    "meaning": "Harmonious",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Kameron Loe",
+      "Kameron Chatman",
+      "Kameron Kelly",
+      "Kameron Woods",
+      "Kameron Taylor"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kane",
+    "popularity_rank": 166,
+    "meaning": "Divine",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kane"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Karson",
+    "popularity_rank": 167,
+    "meaning": "Bright",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Karson Kuhlman",
+      "Karson Evans",
+      "Karson Voiles",
+      "Karson Kuhlman",
+      "Karson Kuhlman"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Karter",
+    "popularity_rank": 168,
+    "meaning": "Beloved",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Karter"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kash",
+    "popularity_rank": 169,
+    "meaning": "Victorious",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Kash"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kason",
+    "popularity_rank": 170,
+    "meaning": "Kind",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Kason Gabbard",
+      "Kason Gabbard",
+      "Kason Gabbard",
+      "Kason Gabbard",
+      "Kason Gabbard"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Kayden",
+    "popularity_rank": 171,
+    "meaning": "Light",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Kayden Kross",
+      "Kayden Gauthier",
+      "Kayden Gauthier",
+      "Kayden Gauthier",
+      "Kayden Gauthier"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Keaton",
+    "popularity_rank": 172,
+    "meaning": "Gentle",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Keaton"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Keegan",
+    "popularity_rank": 173,
+    "meaning": "Creative",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Keegan"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kellen",
+    "popularity_rank": 174,
+    "meaning": "Honest",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Kellen"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Kendall",
+    "popularity_rank": 175,
+    "meaning": "Valley of the River Kent",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Kendall Jenner",
+      "Kendall Schmidt",
+      "Kendall Marshall",
+      "Kendall Fuller",
+      "Kendall Hinton"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kendrick",
+    "popularity_rank": 176,
+    "meaning": "Creative",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kendrick"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kenny",
+    "popularity_rank": 177,
+    "meaning": "Pure",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kenny"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Kent",
+    "popularity_rank": 178,
+    "meaning": "Beautiful",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Kent"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kenton",
+    "popularity_rank": 179,
+    "meaning": "Beautiful",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kenton"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kenyon",
+    "popularity_rank": 180,
+    "meaning": "Divine",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Kenyon"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Keon",
+    "popularity_rank": 181,
+    "meaning": "Inspiring",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Keon"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kermit",
+    "popularity_rank": 182,
+    "meaning": "Powerful",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Kermit"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Keshawn",
+    "popularity_rank": 183,
+    "meaning": "Honest",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Keshawn"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Khalil",
+    "popularity_rank": 184,
+    "meaning": "Strong",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Khalil"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kian",
+    "popularity_rank": 185,
+    "meaning": "Bright",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Kian"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kieran",
+    "popularity_rank": 186,
+    "meaning": "Creative",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Kieran"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Killian",
+    "popularity_rank": 187,
+    "meaning": "Strong",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Killian"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "King",
+    "popularity_rank": 188,
+    "meaning": "Creative",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity King"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kingsley",
+    "popularity_rank": 189,
+    "meaning": "Harmonious",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Kingsley"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kingston",
+    "popularity_rank": 190,
+    "meaning": "Inspiring",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Kingston"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kip",
+    "popularity_rank": 191,
+    "meaning": "Joyful",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Kip"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Kirby",
+    "popularity_rank": 192,
+    "meaning": "Creative",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kirby"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Kirk",
+    "popularity_rank": 193,
+    "meaning": "Victorious",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Kirk"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kobe",
+    "popularity_rank": 194,
+    "meaning": "Wise",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Kobe"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Koby",
+    "popularity_rank": 195,
+    "meaning": "Harmonious",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Koby"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Koda",
+    "popularity_rank": 196,
+    "meaning": "Light",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Koda"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kody",
+    "popularity_rank": 197,
+    "meaning": "Pure",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kody"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Koen",
+    "popularity_rank": 198,
+    "meaning": "Harmonious",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Koen Wauters",
+      "Koen De Bouw",
+      "Koen Casteels",
+      "Koen Verweij",
+      "Koen De Kort"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kolby",
+    "popularity_rank": 199,
+    "meaning": "Beautiful",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Kolby"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kole",
+    "popularity_rank": 200,
+    "meaning": "Bright",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Kole"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kolton",
+    "popularity_rank": 201,
+    "meaning": "Beloved",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Kolton"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Konner",
+    "popularity_rank": 202,
+    "meaning": "Creative",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Konner"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Konnor",
+    "popularity_rank": 203,
+    "meaning": "Victorious",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Konnor McClain",
+      "Konnor McClain",
+      "Konnor McClain",
+      "Konnor McClain",
+      "Konnor McClain"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Korbin",
+    "popularity_rank": 204,
+    "meaning": "Faithful",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Korbin Dallas",
+      "Korbin Dallas",
+      "Korbin Dallas",
+      "Korbin Dallas",
+      "Korbin Dallas"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Korey",
+    "popularity_rank": 205,
+    "meaning": "Joyful",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Korey"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kory",
+    "popularity_rank": 206,
+    "meaning": "Kind",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Kory"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kris",
+    "popularity_rank": 207,
+    "meaning": "Pure",
+    "origin": "Italian",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kris"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kristian",
+    "popularity_rank": 208,
+    "meaning": "Gentle",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Kristian"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kristofer",
+    "popularity_rank": 209,
+    "meaning": "Generous",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kristofer"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kristopher",
+    "popularity_rank": 210,
+    "meaning": "Joyful",
+    "origin": "English",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Kristopher Polaha",
+      "Kristopher Tabori",
+      "Kristopher Van Varenberg",
+      "Kristopher Van Varenberg",
+      "Kristopher Van Varenberg"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kurt",
+    "popularity_rank": 211,
+    "meaning": "Powerful",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Kurt"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kurtis",
+    "popularity_rank": 212,
+    "meaning": "Determined",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Kurtis Blow",
+      "Kurtis Gabriel",
+      "Kurtis Gabriel",
+      "Kurtis Gabriel",
+      "Kurtis Gabriel"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kyan",
+    "popularity_rank": 213,
+    "meaning": "Joyful",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Kyan Douglas",
+      "Kyan Douglas",
+      "Kyan Douglas",
+      "Kyan Douglas",
+      "Kyan Douglas"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Kylan",
+    "popularity_rank": 214,
+    "meaning": "Gift from God",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Kylan Darnell",
+      "Kylan Darnell",
+      "Kylan Darnell",
+      "Kylan Darnell",
+      "Kylan Darnell"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kyle",
+    "popularity_rank": 215,
+    "meaning": "Gentle",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Kyle"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kyler",
+    "popularity_rank": 216,
+    "meaning": "Determined",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Kyler Murray",
+      "Kyler Fackrell",
+      "Kyler Fackrell",
+      "Kyler Fackrell",
+      "Kyler Fackrell"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Kylen",
+    "popularity_rank": 217,
+    "meaning": "Victorious",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Kylen Granson",
+      "Kylen Granson",
+      "Kylen Granson",
+      "Kylen Granson",
+      "Kylen Granson"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Kyson",
+    "popularity_rank": 218,
+    "meaning": "Divine",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Kyson"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Lachlan",
+    "popularity_rank": 219,
+    "meaning": "Joyful",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Lachlan"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Lance",
+    "popularity_rank": 220,
+    "meaning": "Gift from God",
+    "origin": "Scandinavian",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Lance"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Landen",
+    "popularity_rank": 221,
+    "meaning": "Peaceful",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Landen Lucas",
+      "Landen Lucas",
+      "Landen Lucas",
+      "Landen Lucas",
+      "Landen Lucas"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Landry",
+    "popularity_rank": 222,
+    "meaning": "Loyal",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Landry Jones",
+      "Landry Shamet",
+      "Landry Fields",
+      "Landry Bender",
+      "Landry Bender"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lane",
+    "popularity_rank": 223,
+    "meaning": "Peaceful",
+    "origin": "Italian",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Lane Garrison",
+      "Lane Smith",
+      "Lane Frost",
+      "Lane Kiffin",
+      "Lane Kiffin"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Langston",
+    "popularity_rank": 224,
+    "meaning": "Divine",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Langston"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lars",
+    "popularity_rank": 225,
+    "meaning": "Gentle",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Lars"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Latrell",
+    "popularity_rank": 226,
+    "meaning": "Wise",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Latrell Sprewell",
+      "Latrell Sprewell",
+      "Latrell Sprewell",
+      "Latrell Sprewell",
+      "Latrell Sprewell"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Laurence",
+    "popularity_rank": 227,
+    "meaning": "Brave warrior",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Laurence"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lautaro",
+    "popularity_rank": 228,
+    "meaning": "Protector",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Lautaro"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lawson",
+    "popularity_rank": 229,
+    "meaning": "Light",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Lawson Crouse",
+      "Lawson Crouse",
+      "Lawson Crouse",
+      "Lawson Crouse",
+      "Lawson Crouse"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Layne",
+    "popularity_rank": 230,
+    "meaning": "Bright",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Layne"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Layton",
+    "popularity_rank": 231,
+    "meaning": "Light",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Layton"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lazaro",
+    "popularity_rank": 232,
+    "meaning": "Beautiful",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Lazaro"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Leandro",
+    "popularity_rank": 233,
+    "meaning": "Loyal",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Leandro"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Ledger",
+    "popularity_rank": 234,
+    "meaning": "Beloved",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Ledger"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Lee",
+    "popularity_rank": 235,
+    "meaning": "Faithful",
+    "origin": "Greek",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Lee Pace",
+      "Lee Majors",
+      "Lee Marvin",
+      "Lee Van Cleef",
+      "Lee Grant"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Leif",
+    "popularity_rank": 236,
+    "meaning": "Harmonious",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Leif Garrett",
+      "Leif Ove Andsnes",
+      "Leif Erikson",
+      "Leif Ove Andsnes",
+      "Leif Ove Andsnes"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Leighton",
+    "popularity_rank": 237,
+    "meaning": "Protector",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Leighton"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Leland",
+    "popularity_rank": 238,
+    "meaning": "Pure",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Leland"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lennon",
+    "popularity_rank": 239,
+    "meaning": "Inspiring",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Lennon"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lennox",
+    "popularity_rank": 240,
+    "meaning": "Brave warrior",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Lennox"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Leon",
+    "popularity_rank": 241,
+    "meaning": "Determined",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Leon"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Leonard",
+    "popularity_rank": 242,
+    "meaning": "Protector",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Leonard"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Leonardo",
+    "popularity_rank": 243,
+    "meaning": "Courageous",
+    "origin": "Scandinavian",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Leonardo"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Leonel",
+    "popularity_rank": 244,
+    "meaning": "Brave warrior",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Leonel"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Leopold",
+    "popularity_rank": 245,
+    "meaning": "Light",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Leopold"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Leroy",
+    "popularity_rank": 246,
+    "meaning": "Determined",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Leroy Jenkins",
+      "Leroy Sané",
+      "Leroy Hoard",
+      "Leroy Kelly",
+      "Leroy Neiman"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Leslie",
+    "popularity_rank": 247,
+    "meaning": "Protector",
+    "origin": "Greek",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Leslie Nielsen",
+      "Leslie Howard",
+      "Leslie Caron",
+      "Leslie Mann",
+      "Leslie Odom Jr."
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Lester",
+    "popularity_rank": 248,
+    "meaning": "Brave warrior",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Lester"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Lewis",
+    "popularity_rank": 249,
+    "meaning": "Kind",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Lewis Hamilton",
+      "Lewis Black",
+      "Lewis Capaldi",
+      "Lewis Tan",
+      "Lewis Pullman"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Lionel",
+    "popularity_rank": 250,
+    "meaning": "Powerful",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Lionel Messi",
+      "Lionel Richie",
+      "Lionel Barrymore",
+      "Lionel Atwill",
+      "Lionel Stander"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lisandro",
+    "popularity_rank": 251,
+    "meaning": "Kind",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Lisandro"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Lleyton",
+    "popularity_rank": 252,
+    "meaning": "Honest",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Lleyton"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Lloyd",
+    "popularity_rank": 253,
+    "meaning": "Faithful",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Lloyd"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "London",
+    "popularity_rank": 254,
+    "meaning": "Peaceful",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "London Tipton",
+      "London Brown",
+      "London Brown",
+      "London Brown",
+      "London Brown"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lonnie",
+    "popularity_rank": 255,
+    "meaning": "Strong",
+    "origin": "Greek",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Lonnie"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Loren",
+    "popularity_rank": 256,
+    "meaning": "Generous",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lorenzo",
+    "popularity_rank": 257,
+    "meaning": "Victorious",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Louie",
+    "popularity_rank": 258,
+    "meaning": "Faithful",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Louie"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lucian",
+    "popularity_rank": 259,
+    "meaning": "Beautiful",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Luciano",
+    "popularity_rank": 260,
+    "meaning": "Powerful",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lucio",
+    "popularity_rank": 261,
+    "meaning": "Wise",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Lucious",
+    "popularity_rank": 262,
+    "meaning": "Powerful",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lucius",
+    "popularity_rank": 263,
+    "meaning": "Wise",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Lucius"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lucky",
+    "popularity_rank": 264,
+    "meaning": "Inspiring",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Lucky"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Luigi",
+    "popularity_rank": 265,
+    "meaning": "Peaceful",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Luka",
+    "popularity_rank": 266,
+    "meaning": "Beloved",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lukas",
+    "popularity_rank": 267,
+    "meaning": "Generous",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Lukas"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Luther",
+    "popularity_rank": 268,
+    "meaning": "Peaceful",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Luther"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Lyle",
+    "popularity_rank": 269,
+    "meaning": "Divine",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Lyman",
+    "popularity_rank": 270,
+    "meaning": "Noble",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Lyman"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Lyric",
+    "popularity_rank": 271,
+    "meaning": "Courageous",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Lyric"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Mac",
+    "popularity_rank": 272,
+    "meaning": "Gentle",
+    "origin": "French",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Mac"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Mack",
+    "popularity_rank": 273,
+    "meaning": "Victorious",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Mack"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Mackenzie",
+    "popularity_rank": 274,
+    "meaning": "Beloved",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Mackenzie"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Madden",
+    "popularity_rank": 275,
+    "meaning": "Pure",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Madden"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Maddox",
+    "popularity_rank": 276,
+    "meaning": "Light",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Maddox"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Madison",
+    "popularity_rank": 277,
+    "meaning": "Son of Maud",
+    "origin": "Italian",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Madison Beer",
+      "Madison Pettis",
+      "Madison Iseman",
+      "Madison Davenport",
+      "Madison Lintz"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Magnus",
+    "popularity_rank": 278,
+    "meaning": "Strong",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Magnus"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Maison",
+    "popularity_rank": 279,
+    "meaning": "Inspiring",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Maison"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Major",
+    "popularity_rank": 280,
+    "meaning": "Beautiful",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Major"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Makai",
+    "popularity_rank": 281,
+    "meaning": "Wise",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Makai"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Makhi",
+    "popularity_rank": 282,
+    "meaning": "Brave warrior",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Makhi"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Malachi",
+    "popularity_rank": 283,
+    "meaning": "Pure",
+    "origin": "Latin",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Malakai",
+    "popularity_rank": 284,
+    "meaning": "Gentle",
+    "origin": "Scottish",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Malaki",
+    "popularity_rank": 285,
+    "meaning": "Harmonious",
+    "origin": "Italian",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Malcolm",
+    "popularity_rank": 286,
+    "meaning": "Kind",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Malcolm"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Malcom",
+    "popularity_rank": 287,
+    "meaning": "Light",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Malcom"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Malik",
+    "popularity_rank": 288,
+    "meaning": "Light",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Malik"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Malvin",
+    "popularity_rank": 289,
+    "meaning": "Beautiful",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Malvin"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Manuel",
+    "popularity_rank": 290,
+    "meaning": "Generous",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Manuel"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Marc",
+    "popularity_rank": 291,
+    "meaning": "Inspiring",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Marcel",
+    "popularity_rank": 292,
+    "meaning": "Harmonious",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Marcelo",
+    "popularity_rank": 293,
+    "meaning": "Powerful",
+    "origin": "Italian",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Marcelo"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Marco",
+    "popularity_rank": 294,
+    "meaning": "Kind",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Marco"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Marcos",
+    "popularity_rank": 295,
+    "meaning": "Beautiful",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Marcos"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Mario",
+    "popularity_rank": 296,
+    "meaning": "Loyal",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Mario"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Markus",
+    "popularity_rank": 297,
+    "meaning": "Inspiring",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Markus"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Marley",
+    "popularity_rank": 298,
+    "meaning": "Gift from God",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Marley"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Marlon",
+    "popularity_rank": 299,
+    "meaning": "Creative",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Marlon"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Marquis",
+    "popularity_rank": 300,
+    "meaning": "Divine",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Marshall",
+    "popularity_rank": 301,
+    "meaning": "Joyful",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Martin",
+    "popularity_rank": 302,
+    "meaning": "Light",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Martin"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Marty",
+    "popularity_rank": 303,
+    "meaning": "Bright",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Marvin",
+    "popularity_rank": 304,
+    "meaning": "Victorious",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Marvin"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Mathew",
+    "popularity_rank": 305,
+    "meaning": "Gift from God",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Mathias",
+    "popularity_rank": 306,
+    "meaning": "Victorious",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Mathias"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Matias",
+    "popularity_rank": 307,
+    "meaning": "Harmonious",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Matias"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Matteo",
+    "popularity_rank": 308,
+    "meaning": "Noble",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Matteo"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Matthias",
+    "popularity_rank": 309,
+    "meaning": "Loyal",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Matthias"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Maurice",
+    "popularity_rank": 310,
+    "meaning": "Divine",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Maurice"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Mauricio",
+    "popularity_rank": 311,
+    "meaning": "Joyful",
+    "origin": "Scandinavian",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Mauricio"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Maxim",
+    "popularity_rank": 312,
+    "meaning": "Beautiful",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Maximilian",
+    "popularity_rank": 313,
+    "meaning": "Bright",
+    "origin": "Italian",
+    "syllables": 4,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Maximilian"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Maximiliano",
+    "popularity_rank": 314,
+    "meaning": "Determined",
+    "origin": "Scottish",
+    "syllables": 5,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Maximo",
+    "popularity_rank": 315,
+    "meaning": "Pure",
+    "origin": "German",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Maximo"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Maximus",
+    "popularity_rank": 316,
+    "meaning": "Determined",
+    "origin": "German",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Maximus"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Maxwell",
+    "popularity_rank": 317,
+    "meaning": "Strong",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Mayson",
+    "popularity_rank": 318,
+    "meaning": "Peaceful",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Mekhi",
+    "popularity_rank": 319,
+    "meaning": "Strong",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Mekhi"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Melvin",
+    "popularity_rank": 320,
+    "meaning": "Creative",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Melvin"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Memphis",
+    "popularity_rank": 321,
+    "meaning": "Wise",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Merrick",
+    "popularity_rank": 322,
+    "meaning": "Inspiring",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Merrick"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Messiah",
+    "popularity_rank": 323,
+    "meaning": "Wise",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Micheal",
+    "popularity_rank": 324,
+    "meaning": "Noble",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Micheal"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Mickey",
+    "popularity_rank": 325,
+    "meaning": "Faithful",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Mickey"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Mikael",
+    "popularity_rank": 326,
+    "meaning": "Brave warrior",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Mikael"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Mike",
+    "popularity_rank": 327,
+    "meaning": "Faithful",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Mikel",
+    "popularity_rank": 328,
+    "meaning": "Harmonious",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Mikel"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Miller",
+    "popularity_rank": 329,
+    "meaning": "Harmonious",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Miller"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Milo",
+    "popularity_rank": 330,
+    "meaning": "Bright",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Milton",
+    "popularity_rank": 331,
+    "meaning": "Beautiful",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Milton"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Misael",
+    "popularity_rank": 332,
+    "meaning": "Brave warrior",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Misael"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Mitchell",
+    "popularity_rank": 333,
+    "meaning": "Determined",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Mohamed",
+    "popularity_rank": 334,
+    "meaning": "Harmonious",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Mohamed"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Mohammad",
+    "popularity_rank": 335,
+    "meaning": "Joyful",
+    "origin": "English",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Mohammad"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Mohammed",
+    "popularity_rank": 336,
+    "meaning": "Gentle",
+    "origin": "Spanish",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Mohammed"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Moises",
+    "popularity_rank": 337,
+    "meaning": "Bright",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Moises"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Monte",
+    "popularity_rank": 338,
+    "meaning": "Protector",
+    "origin": "French",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Morgan",
+    "popularity_rank": 339,
+    "meaning": "Sea circle, great brightness",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Morgan Freeman",
+      "Morgan Fairchild",
+      "Morgan Spurlock",
+      "Morgan Saylor",
+      "Morgan Lily"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Moses",
+    "popularity_rank": 340,
+    "meaning": "Strong",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Moses"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Moshe",
+    "popularity_rank": 341,
+    "meaning": "Beloved",
+    "origin": "French",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Moshe"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Muhammad",
+    "popularity_rank": 342,
+    "meaning": "Strong",
+    "origin": "Spanish",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Musa",
+    "popularity_rank": 343,
+    "meaning": "Loyal",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Mustafa",
+    "popularity_rank": 344,
+    "meaning": "Pure",
+    "origin": "English",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Mustafa"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Myles",
+    "popularity_rank": 345,
+    "meaning": "Courageous",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Myles"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Nash",
+    "popularity_rank": 346,
+    "meaning": "Beloved",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Nash"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Nasir",
+    "popularity_rank": 347,
+    "meaning": "Divine",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Nasir"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Nathen",
+    "popularity_rank": 348,
+    "meaning": "Pure",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Nathen"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Nathanael",
+    "popularity_rank": 349,
+    "meaning": "Light",
+    "origin": "Italian",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Nathanael"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Nathaniel",
+    "popularity_rank": 350,
+    "meaning": "Noble",
+    "origin": "Scottish",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Nathaniel"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Neal",
+    "popularity_rank": 351,
+    "meaning": "Victorious",
+    "origin": "French",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Neal"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Ned",
+    "popularity_rank": 352,
+    "meaning": "Divine",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Ned"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Neil",
+    "popularity_rank": 353,
+    "meaning": "Generous",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nelson",
+    "popularity_rank": 354,
+    "meaning": "Peaceful",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Nelson"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nestor",
+    "popularity_rank": 355,
+    "meaning": "Brave warrior",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Nestor"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nevaeh",
+    "popularity_rank": 356,
+    "meaning": "Heaven spelled backwards",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Nevaeh",
+      "Nevaeh Desirae",
+      "Nevaeh Riley",
+      "Nevaeh Adams",
+      "Nevaeh Brown"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nevin",
+    "popularity_rank": 357,
+    "meaning": "Pure",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Nevin"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Neymar",
+    "popularity_rank": 358,
+    "meaning": "Beautiful",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Neymar"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Niall",
+    "popularity_rank": 359,
+    "meaning": "Inspiring",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Niall"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Nick",
+    "popularity_rank": 360,
+    "meaning": "Creative",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Nickolas",
+    "popularity_rank": 361,
+    "meaning": "Gift from God",
+    "origin": "Spanish",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nico",
+    "popularity_rank": 362,
+    "meaning": "Peaceful",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Nico"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nicolas",
+    "popularity_rank": 363,
+    "meaning": "Powerful",
+    "origin": "German",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Nigel",
+    "popularity_rank": 364,
+    "meaning": "Gift from God",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Nigel"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Niklas",
+    "popularity_rank": 365,
+    "meaning": "Bright",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Niklas"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Niko",
+    "popularity_rank": 366,
+    "meaning": "Joyful",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Niko"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Nikolai",
+    "popularity_rank": 367,
+    "meaning": "Joyful",
+    "origin": "Italian",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Nikolai"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nikolas",
+    "popularity_rank": 368,
+    "meaning": "Victorious",
+    "origin": "Scottish",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nixon",
+    "popularity_rank": 369,
+    "meaning": "Light",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Nixon"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Noble",
+    "popularity_rank": 370,
+    "meaning": "Inspiring",
+    "origin": "Italian",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Noble"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Noe",
+    "popularity_rank": 371,
+    "meaning": "Strong",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Noe"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Noel",
+    "popularity_rank": 372,
+    "meaning": "Faithful",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nolen",
+    "popularity_rank": 373,
+    "meaning": "Joyful",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Nolen"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Norbert",
+    "popularity_rank": 374,
+    "meaning": "Gentle",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Norman",
+    "popularity_rank": 375,
+    "meaning": "Victorious",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Norman"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Nova",
+    "popularity_rank": 376,
+    "meaning": "New, star",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Nova Peris",
+      "Nova Rockefeller",
+      "Nova Miller",
+      "Nova Galaxia",
+      "Nova Ren Suma"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Nyah",
+    "popularity_rank": 377,
+    "meaning": "Loyal",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Nyah"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Oakley",
+    "popularity_rank": 378,
+    "meaning": "Loyal",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Oakley"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Odin",
+    "popularity_rank": 379,
+    "meaning": "Light",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Olaf",
+    "popularity_rank": 380,
+    "meaning": "Harmonious",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Oleg",
+    "popularity_rank": 381,
+    "meaning": "Kind",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Oleg"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Olin",
+    "popularity_rank": 382,
+    "meaning": "Powerful",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Olin"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Ollie",
+    "popularity_rank": 383,
+    "meaning": "Beloved",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Ollie"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Omar",
+    "popularity_rank": 384,
+    "meaning": "Determined",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Omar"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Omari",
+    "popularity_rank": 385,
+    "meaning": "Victorious",
+    "origin": "Scottish",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Omer",
+    "popularity_rank": 386,
+    "meaning": "Brave warrior",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Oren",
+    "popularity_rank": 387,
+    "meaning": "Inspiring",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Oren"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Orion",
+    "popularity_rank": 388,
+    "meaning": "Divine",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Orion"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Orlando",
+    "popularity_rank": 389,
+    "meaning": "Loyal",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Orlando"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Oscar",
+    "popularity_rank": 390,
+    "meaning": "Brave warrior",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Oscar"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Osvaldo",
+    "popularity_rank": 391,
+    "meaning": "Courageous",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Oswald",
+    "popularity_rank": 392,
+    "meaning": "Determined",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Oswald"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Otis",
+    "popularity_rank": 393,
+    "meaning": "Protector",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Otis"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Otto",
+    "popularity_rank": 394,
+    "meaning": "Powerful",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Otto"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Pablo",
+    "popularity_rank": 395,
+    "meaning": "Beloved",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Pablo"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Pacey",
+    "popularity_rank": 396,
+    "meaning": "Inspiring",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Pacey"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Paco",
+    "popularity_rank": 397,
+    "meaning": "Kind",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Paco"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Paolo",
+    "popularity_rank": 398,
+    "meaning": "Loyal",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Pascal",
+    "popularity_rank": 399,
+    "meaning": "Loyal",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Pascal"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Pat",
+    "popularity_rank": 400,
+    "meaning": "Gentle",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Paxton",
+    "popularity_rank": 401,
+    "meaning": "Bright",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Payton",
+    "popularity_rank": 402,
+    "meaning": "Warrior's town",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Payton List",
+      "Payton Manning",
+      "Payton Pritchard",
+      "Payton Gendron",
+      "Payton Otterdahl"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Pedro",
+    "popularity_rank": 403,
+    "meaning": "Peaceful",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Peyton",
+    "popularity_rank": 404,
+    "meaning": "Gentle",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Peyton"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Phillip",
+    "popularity_rank": 405,
+    "meaning": "Beloved",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Phoenix",
+    "popularity_rank": 406,
+    "meaning": "Dark red, mythical bird",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Phoenix Marie",
+      "Phoenix Rayne",
+      "Phoenix Skye",
+      "Phoenix Boudreau",
+      "Phoenix Carnevale"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Pierce",
+    "popularity_rank": 407,
+    "meaning": "Loyal",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Pierre",
+    "popularity_rank": 408,
+    "meaning": "Loyal",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Pierre"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Porter",
+    "popularity_rank": 409,
+    "meaning": "Honest",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Preston",
+    "popularity_rank": 410,
+    "meaning": "Creative",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Preston"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Prince",
+    "popularity_rank": 411,
+    "meaning": "Beautiful",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Prince"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Princeton",
+    "popularity_rank": 412,
+    "meaning": "Beautiful",
+    "origin": "Latin",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Princeton"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Quentin",
+    "popularity_rank": 413,
+    "meaning": "Gentle",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Quentin"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Quincy",
+    "popularity_rank": 414,
+    "meaning": "Pure",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Quincy"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Quinn",
+    "popularity_rank": 415,
+    "meaning": "Wisdom, reason",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": [
+      "Quinn Shephard",
+      "Quinn Cummings",
+      "Quinn Fabray",
+      "Quinn Allman",
+      "Quinn Lord"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Quinten",
+    "popularity_rank": 416,
+    "meaning": "Inspiring",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Quintin",
+    "popularity_rank": 417,
+    "meaning": "Brave warrior",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Quinton",
+    "popularity_rank": 418,
+    "meaning": "Beloved",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Quinton"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rafael",
+    "popularity_rank": 419,
+    "meaning": "Brave warrior",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Raheem",
+    "popularity_rank": 420,
+    "meaning": "Brave warrior",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Raheem"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rahul",
+    "popularity_rank": 421,
+    "meaning": "Gift from God",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Rahul"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Raiden",
+    "popularity_rank": 422,
+    "meaning": "Noble",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Raiden"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Ramiro",
+    "popularity_rank": 423,
+    "meaning": "Bright",
+    "origin": "Scottish",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Ramiro"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Ramon",
+    "popularity_rank": 424,
+    "meaning": "Bright",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Ramon"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Ramsay",
+    "popularity_rank": 425,
+    "meaning": "Loyal",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Ramsey",
+    "popularity_rank": 426,
+    "meaning": "Protector",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Randal",
+    "popularity_rank": 427,
+    "meaning": "Peaceful",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Randall",
+    "popularity_rank": 428,
+    "meaning": "Generous",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Raphael",
+    "popularity_rank": 429,
+    "meaning": "Brave warrior",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rashad",
+    "popularity_rank": 430,
+    "meaning": "Peaceful",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Rashad"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Raul",
+    "popularity_rank": 431,
+    "meaning": "Divine",
+    "origin": "Italian",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Raven",
+    "popularity_rank": 432,
+    "meaning": "Inspiring",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Ray",
+    "popularity_rank": 433,
+    "meaning": "Determined",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Ray"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rayden",
+    "popularity_rank": 434,
+    "meaning": "Gentle",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Rayden"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Raylan",
+    "popularity_rank": 435,
+    "meaning": "Honest",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Raylan"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Reagan",
+    "popularity_rank": 436,
+    "meaning": "Inspiring",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Reece",
+    "popularity_rank": 437,
+    "meaning": "Determined",
+    "origin": "French",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Reece"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Reed",
+    "popularity_rank": 438,
+    "meaning": "Faithful",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Reese",
+    "popularity_rank": 439,
+    "meaning": "Enthusiasm, ardor",
+    "origin": "Scottish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Reese Witherspoon",
+      "Reese Hoffa",
+      "Reese Dismukes",
+      "Reese Hannon",
+      "Reese Mishler"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Regan",
+    "popularity_rank": 440,
+    "meaning": "Gentle",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Reggie",
+    "popularity_rank": 441,
+    "meaning": "Light",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Reginald",
+    "popularity_rank": 442,
+    "meaning": "Inspiring",
+    "origin": "English",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Reid",
+    "popularity_rank": 443,
+    "meaning": "Loyal",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Reid"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Reilly",
+    "popularity_rank": 444,
+    "meaning": "Creative",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Reilly"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Remington",
+    "popularity_rank": 445,
+    "meaning": "Wise",
+    "origin": "Greek",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Remington"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Remus",
+    "popularity_rank": 446,
+    "meaning": "Harmonious",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Remy",
+    "popularity_rank": 447,
+    "meaning": "Kind",
+    "origin": "Italian",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Remy"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Ren",
+    "popularity_rank": 448,
+    "meaning": "Beloved",
+    "origin": "French",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Ren"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Rene",
+    "popularity_rank": 449,
+    "meaning": "Light",
+    "origin": "Spanish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Rene"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Reuben",
+    "popularity_rank": 450,
+    "meaning": "Powerful",
+    "origin": "Scandinavian",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Reuben"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Rex",
+    "popularity_rank": 451,
+    "meaning": "Divine",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Rex"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Rey",
+    "popularity_rank": 452,
+    "meaning": "Joyful",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Rey"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Reyansh",
+    "popularity_rank": 453,
+    "meaning": "Strong",
+    "origin": "English",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Reyansh"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rhett",
+    "popularity_rank": 454,
+    "meaning": "Generous",
+    "origin": "Italian",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rhys",
+    "popularity_rank": 455,
+    "meaning": "Victorious",
+    "origin": "Latin",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Rhys"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Ricardo",
+    "popularity_rank": 456,
+    "meaning": "Peaceful",
+    "origin": "French",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Ricardo"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Richie",
+    "popularity_rank": 457,
+    "meaning": "Gift from God",
+    "origin": "Scandinavian",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Rick",
+    "popularity_rank": 458,
+    "meaning": "Divine",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Rick"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rickey",
+    "popularity_rank": 459,
+    "meaning": "Protector",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Islamic",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Ricky",
+    "popularity_rank": 460,
+    "meaning": "Gentle",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Ricky"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rico",
+    "popularity_rank": 461,
+    "meaning": "Faithful",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Rico"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Ridge",
+    "popularity_rank": 462,
+    "meaning": "Bright",
+    "origin": "French",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Ridge"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Rigoberto",
+    "popularity_rank": 463,
+    "meaning": "Pure",
+    "origin": "Irish",
+    "syllables": 4,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Riley",
+    "popularity_rank": 464,
+    "meaning": "Rye clearing",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Riley Keough",
+      "Riley Reid",
+      "Riley Voelkel",
+      "Riley Smith",
+      "Riley Steele"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Rio",
+    "popularity_rank": 465,
+    "meaning": "Brave warrior",
+    "origin": "Scandinavian",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Rio"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Rishi",
+    "popularity_rank": 466,
+    "meaning": "Determined",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "River",
+    "popularity_rank": 467,
+    "meaning": "Stream of water",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "River Phoenix",
+      "River Cuomo",
+      "River Viiperi",
+      "River Alexander",
+      "River L. June"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Robbie",
+    "popularity_rank": 468,
+    "meaning": "Powerful",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Robbie"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Roberto",
+    "popularity_rank": 469,
+    "meaning": "Kind",
+    "origin": "French",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Roberto"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Robin",
+    "popularity_rank": 470,
+    "meaning": "Courageous",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Robin"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Robinson",
+    "popularity_rank": 471,
+    "meaning": "Generous",
+    "origin": "French",
+    "syllables": 3,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Robinson"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rocco",
+    "popularity_rank": 472,
+    "meaning": "Honest",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Rocky",
+    "popularity_rank": 473,
+    "meaning": "Beloved",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Rocky"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rod",
+    "popularity_rank": 474,
+    "meaning": "Beautiful",
+    "origin": "Welsh",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Roderick",
+    "popularity_rank": 475,
+    "meaning": "Loyal",
+    "origin": "Latin",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Roderick"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rodney",
+    "popularity_rank": 476,
+    "meaning": "Wise",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Rodolfo",
+    "popularity_rank": 477,
+    "meaning": "Determined",
+    "origin": "Spanish",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Rodolfo"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Rodrigo",
+    "popularity_rank": 478,
+    "meaning": "Beloved",
+    "origin": "Hebrew",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Rodrigo"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 4
+  },
+  {
+    "name": "Rogelio",
+    "popularity_rank": 479,
+    "meaning": "Powerful",
+    "origin": "German",
+    "syllables": 3,
+    "style": "Classic",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Roger",
+    "popularity_rank": 480,
+    "meaning": "Pure",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Roger"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Rohan",
+    "popularity_rank": 481,
+    "meaning": "Light",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Rohan"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Roland",
+    "popularity_rank": 482,
+    "meaning": "Generous",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Roland"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Rolando",
+    "popularity_rank": 483,
+    "meaning": "Faithful",
+    "origin": "Irish",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Rolando"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rome",
+    "popularity_rank": 484,
+    "meaning": "Determined",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Rome"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Romeo",
+    "popularity_rank": 485,
+    "meaning": "Generous",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Romeo"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Ronan",
+    "popularity_rank": 486,
+    "meaning": "Creative",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": [
+      "Celebrity Ronan"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Ronin",
+    "popularity_rank": 487,
+    "meaning": "Protector",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Ronin"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Ronnie",
+    "popularity_rank": 488,
+    "meaning": "Peaceful",
+    "origin": "Scandinavian",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Ronnie"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rory",
+    "popularity_rank": 489,
+    "meaning": "Wise",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Rory"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Roscoe",
+    "popularity_rank": 490,
+    "meaning": "Powerful",
+    "origin": "German",
+    "syllables": 1,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Ross",
+    "popularity_rank": 491,
+    "meaning": "Determined",
+    "origin": "Hebrew",
+    "syllables": 1,
+    "style": "Vintage",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Ross"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Rowan",
+    "popularity_rank": 492,
+    "meaning": "Little redhead",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Rowan Atkinson",
+      "Rowan Blanchard",
+      "Rowan Sebastian Atkinson",
+      "Rowan Joffe",
+      "Rowan Marshall"
+    ],
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Rowen",
+    "popularity_rank": 493,
+    "meaning": "Joyful",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": [
+      "Celebrity Rowen"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Royal",
+    "popularity_rank": 494,
+    "meaning": "Strong",
+    "origin": "Scandinavian",
+    "syllables": 1,
+    "style": "Modern",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Royal"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Royce",
+    "popularity_rank": 495,
+    "meaning": "Courageous",
+    "origin": "Italian",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": [
+      "Celebrity Royce"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Ruben",
+    "popularity_rank": 496,
+    "meaning": "Faithful",
+    "origin": "Scottish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Ruben"
+    ],
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Rudy",
+    "popularity_rank": 497,
+    "meaning": "Gift from God",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 1
+  },
+  {
+    "name": "Rufus",
+    "popularity_rank": 498,
+    "meaning": "Light",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Rufus"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Rupert",
+    "popularity_rank": 499,
+    "meaning": "Beloved",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Hindu",
+    "celebrity_association": [
+      "Celebrity Rupert"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Rusty",
+    "popularity_rank": 500,
+    "meaning": "Divine",
+    "origin": "Welsh",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Islamic",
+    "celebrity_association": [
+      "Celebrity Rusty"
+    ],
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Aaden",
+    "popularity_rank": 501,
+    "meaning": "Light",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Aarav",
+    "popularity_rank": 502,
+    "meaning": "Beautiful",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Aaren",
+    "popularity_rank": 503,
+    "meaning": "Brave warrior",
+    "origin": "Greek",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Aaric",
+    "popularity_rank": 504,
+    "meaning": "Strong",
+    "origin": "Irish",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Aariz",
+    "popularity_rank": 505,
+    "meaning": "Brave warrior",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Aarush",
+    "popularity_rank": 506,
+    "meaning": "Gift from God",
+    "origin": "Hebrew",
+    "syllables": 2,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Aaryan",
+    "popularity_rank": 507,
+    "meaning": "Beautiful",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 3
+  },
+  {
+    "name": "Aayden",
+    "popularity_rank": 508,
+    "meaning": "Gift from God",
+    "origin": "French",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 3
+  },
+  {
+    "name": "Abbas",
+    "popularity_rank": 509,
+    "meaning": "Strong",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 2
+  },
+  {
+    "name": "Abdiel",
+    "popularity_rank": 510,
+    "meaning": "Wise",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Abdul",
+    "popularity_rank": 511,
+    "meaning": "Gift from God",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Abdullah",
+    "popularity_rank": 512,
+    "meaning": "Strong",
+    "origin": "Spanish",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 2
+  },
+  {
+    "name": "Abe",
+    "popularity_rank": 513,
+    "meaning": "Brave warrior",
+    "origin": "Greek",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 4
+  },
+  {
+    "name": "Abel",
+    "popularity_rank": 514,
+    "meaning": "Gift from God",
+    "origin": "Spanish",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 2
+  },
+  {
+    "name": "Abelardo",
+    "popularity_rank": 515,
+    "meaning": "Protector",
+    "origin": "Hebrew",
+    "syllables": 4,
+    "style": "Traditional",
+    "religious": "Christian",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 3
+  },
+  {
+    "name": "Abner",
+    "popularity_rank": 516,
+    "meaning": "Protector",
+    "origin": "English",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Abraham",
+    "popularity_rank": 517,
+    "meaning": "Light",
+    "origin": "German",
+    "syllables": 3,
+    "style": "Modern",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 5,
+    "artistic_score": 1
+  },
+  {
+    "name": "Abram",
+    "popularity_rank": 518,
+    "meaning": "Brave warrior",
+    "origin": "German",
+    "syllables": 2,
+    "style": "Vintage",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Abrar",
+    "popularity_rank": 519,
+    "meaning": "Beautiful",
+    "origin": "Latin",
+    "syllables": 2,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 4,
+    "artistic_score": 4
+  },
+  {
+    "name": "Ace",
+    "popularity_rank": 520,
+    "meaning": "Protector",
+    "origin": "Irish",
+    "syllables": 1,
+    "style": "Classic",
+    "religious": null,
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 1
+  },
+  {
+    "name": "Achilles",
+    "popularity_rank": 521,
+    "meaning": "Protector",
+    "origin": "Irish",
+    "syllables": 3,
+    "style": "Traditional",
+    "religious": "Biblical",
+    "celebrity_association": null,
+    "masculine_score": 3,
+    "artistic_score": 2
+  }
+]
