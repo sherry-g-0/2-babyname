@@ -1,4 +1,4 @@
-# Baby Name Finder 👶 :D
+# Baby Name Finder 👶 
 
 A comprehensive website to help new parents find the perfect name for their baby based on personalized preferences and priorities.
 
